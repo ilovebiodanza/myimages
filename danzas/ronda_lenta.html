@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronda Lenta · Vivencia de Biodanza</title>
+<meta name="description" content="Descripción de la vivencia Ronda Lenta en el Sistema Biodanza: propósito, elementos claves, dinámica, beneficios, consigna, lugar en la curva vivencial, músicas e imagen sugerida.">
+<style>
+  :root{
+    --paper:#faf6ee;
+    --paper-2:#f2ebdf;
+    --card:#fffdf8;
+    --ink:#26332c;
+    --muted:#5f6b62;
+    --green:#355446;
+    --sage:#8fa68e;
+    --terra:#8a4b35;
+    --gold:#c2a15a;
+    --line:rgba(53,84,70,.17);
+    --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+    --sans:"Avenir Next",Avenir,"Segoe UI",system-ui,-apple-system,sans-serif;
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(194,161,90,.10), transparent 60%),
+      radial-gradient(900px 500px at -10% 30%, rgba(143,166,142,.10), transparent 60%),
+      var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  ::selection{background:rgba(179,106,79,.18)}
+
+  .page{max-width:1060px;margin:0 auto;padding:0 28px}
+  .inner{max-width:880px;margin:0 auto}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;padding:76px 0 44px;border-bottom:1px solid var(--line);overflow:hidden}
+  .hero-copy{position:relative;z-index:2;max-width:660px}
+  .eyebrow{
+    margin:0 0 20px;
+    font-size:.72rem;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--terra);
+    font-weight:600;
+  }
+  h1{
+    margin:0;
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:clamp(3.4rem,8vw,6.2rem);
+    line-height:.92;
+    letter-spacing:-.025em;
+    color:var(--green);
+  }
+  .subtitle{
+    margin:18px 0 0;
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:clamp(1.2rem,2.4vw,1.55rem);
+    color:var(--terra);
+    letter-spacing:.005em;
+  }
+  .hero-rule{width:64px;height:2px;background:var(--gold);margin:28px 0 26px}
+  .lead{
+    margin:0;
+    font-size:1.08rem;
+    line-height:1.75;
+    color:var(--ink);
+    max-width:60ch;
+  }
+  .hero-mark{
+    position:absolute;
+    right:-40px;
+    top:54px;
+    width:330px;
+    height:330px;
+    opacity:.5;
+    pointer-events:none;
+    z-index:1;
+  }
+  .hero-mark circle{fill:none;stroke:var(--sage);stroke-width:.9}
+  .hero-mark circle:nth-child(2){stroke:var(--terra);opacity:.55}
+  .hero-mark circle:nth-child(3){stroke:var(--gold);opacity:.8}
+
+  /* ---------- FIGURE ---------- */
+  .figure{margin:42px 0 10px}
+  .figure-frame{
+    background:var(--card);
+    border:1px solid var(--line);
+    padding:10px;
+    box-shadow:0 20px 50px -30px rgba(38,51,44,.45);
+  }
+  .figure img{display:block;width:100%;height:auto;border-radius:2px}
+  figcaption{
+    margin:16px auto 0;
+    max-width:62ch;
+    text-align:center;
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:1.02rem;
+    line-height:1.55;
+    color:var(--muted);
+  }
+  figcaption::before{
+    content:"";
+    display:block;
+    width:36px;
+    height:1px;
+    background:var(--gold);
+    margin:0 auto 12px;
+  }
+
+  /* ---------- FICHA ---------- */
+  dl.ficha{
+    display:grid;
+    margin:34px 0 8px;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .ficha div{background:var(--paper);padding:16px 18px}
+  .ficha dt{
+    margin:0 0 4px;
+    font-size:.63rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--terra);
+    font-weight:700;
+  }
+  .ficha dd{margin:0;font-size:.94rem;line-height:1.45;color:var(--ink)}
+  .ficha dd span{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+
+  /* ---------- SECTIONS ---------- */
+  .section{padding:52px 0 8px;border-top:1px solid var(--line);margin-top:44px}
+  .section-head{display:flex;align-items:baseline;gap:16px;margin-bottom:22px}
+  .num{
+    flex:0 0 auto;
+    font-family:var(--serif);
+    font-size:.86rem;
+    letter-spacing:.12em;
+    color:var(--terra);
+    border-top:1px solid var(--terra);
+    padding-top:6px;
+  }
+  h2{
+    margin:0;
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:clamp(1.65rem,3.4vw,2.15rem);
+    line-height:1.12;
+    letter-spacing:-.01em;
+    color:var(--green);
+  }
+  h3{
+    margin:30px 0 8px;
+    font-family:var(--sans);
+    font-size:1.02rem;
+    font-weight:650;
+    line-height:1.35;
+    color:var(--green);
+    letter-spacing:.002em;
+  }
+  h3::before{
+    content:"";
+    display:inline-block;
+    width:18px;
+    height:1px;
+    background:var(--terra);
+    vertical-align:middle;
+    margin-right:10px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 16px;max-width:72ch}
+  .section p:last-child{margin-bottom:0}
+  em{color:inherit}
+  strong{font-weight:650;color:var(--green)}
+  .source{
+    background:var(--paper-2);
+    border-left:3px solid var(--sage);
+    padding:18px 22px;
+    margin:0 0 26px;
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:1.02rem;
+    line-height:1.65;
+    color:#4c5a51;
+  }
+  .source .label{
+    display:block;
+    font-family:var(--sans);
+    font-style:normal;
+    font-size:.62rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--terra);
+    font-weight:700;
+    margin-bottom:8px;
+  }
+
+  ul,ol{margin:0 0 18px;padding-left:1.35em;max-width:72ch}
+  li{margin:0 0 9px;padding-left:.2em}
+  li::marker{color:var(--terra)}
+  ul.clean{list-style:none;padding-left:0}
+  ul.clean li{
+    position:relative;
+    padding-left:20px;
+  }
+  ul.clean li::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:.72em;
+    width:7px;
+    height:7px;
+    border:1px solid var(--terra);
+    border-radius:50%;
+  }
+
+  /* ---------- CALLOUTS ---------- */
+  .callout{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-top:2px solid var(--sage);
+    padding:22px 24px;
+    margin:26px 0;
+  }
+  .callout .callout-title{
+    margin:0 0 10px;
+    font-size:.66rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--terra);
+  }
+  .callout p:last-child{margin-bottom:0}
+  .caution{
+    background:#f7efe6;
+    border-left:3px solid var(--terra);
+    padding:20px 24px;
+    margin:26px 0;
+  }
+  .caution .callout-title{color:var(--terra)}
+  .caution ul{margin-bottom:0}
+  .caution li::marker{color:var(--terra)}
+
+  /* ---------- CONSIGNA ---------- */
+  .consigna{
+    position:relative;
+    margin:28px 0 26px;
+    padding:34px 0 30px 0;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .consigna::before{
+    content:"“";
+    position:absolute;
+    top:-4px;
+    left:-6px;
+    font-family:var(--serif);
+    font-size:5.2rem;
+    line-height:1;
+    color:var(--gold);
+    opacity:.45;
+  }
+  .consigna p{
+    position:relative;
+    margin:0;
+    padding-left:34px;
+    font-family:var(--serif);
+    font-size:clamp(1.28rem,2.8vw,1.7rem);
+    line-height:1.5;
+    color:var(--green);
+    max-width:36ch;
+  }
+  .consigna .who{
+    display:block;
+    margin-top:14px;
+    font-family:var(--sans);
+    font-size:.68rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .micro{
+    display:grid;
+    gap:0;
+    margin:22px 0;
+    border-top:1px solid var(--line);
+  }
+  .micro div{
+    display:grid;
+    grid-template-columns:130px 1fr;
+    gap:20px;
+    padding:14px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .micro dt{
+    font-size:.62rem;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    color:var(--terra);
+    font-weight:700;
+    padding-top:3px;
+  }
+  .micro dd{
+    margin:0;
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:1.02rem;
+    line-height:1.55;
+    color:var(--ink);
+  }
+
+  /* ---------- TABLES ---------- */
+  .table-wrap{overflow-x:auto;margin:22px 0 18px;border-top:1px solid var(--green)}
+  table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.5;min-width:620px}
+  caption{
+    caption-side:top;
+    text-align:left;
+    font-size:.66rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--terra);
+    font-weight:700;
+    padding:12px 0 8px;
+  }
+  th{
+    text-align:left;
+    font-size:.62rem;
+    letter-spacing:.13em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+    padding:10px 14px 10px 0;
+    border-bottom:1px solid var(--line);
+    vertical-align:bottom;
+  }
+  td, tbody th{
+    padding:13px 14px 13px 0;
+    border-bottom:1px solid var(--line);
+    vertical-align:top;
+  }
+  tbody th{
+    text-align:left;
+    font-size:.9rem;
+    letter-spacing:0;
+    text-transform:none;
+    font-weight:650;
+    color:var(--ink);
+  }
+  td:last-child,th:last-child{padding-right:0}
+  td strong{font-weight:650}
+  .dur{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
+  .tag{
+    display:inline-block;
+    font-size:.6rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--green);
+    border:1px solid var(--sage);
+    padding:2px 7px;
+    border-radius:999px;
+    white-space:nowrap;
+  }
+  .tag.terra{color:var(--terra);border-color:rgba(179,106,79,.5)}
+
+  /* ---------- BENEFITS ---------- */
+  .benefits{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;margin:26px 0 8px}
+  .benefit{border-top:2px solid var(--sage);padding-top:14px}
+  .benefit h3{margin-top:0;font-size:.98rem}
+  .benefit h3::before{display:none}
+  .benefit .dim{
+    display:block;
+    font-size:.6rem;
+    letter-spacing:.17em;
+    text-transform:uppercase;
+    color:var(--terra);
+    margin-bottom:4px;
+    font-weight:700;
+  }
+  .benefit p{font-size:.96rem;margin-bottom:0}
+
+  /* ---------- CLOSING ---------- */
+  .closing{
+    margin-top:54px;
+    padding:34px 0 0;
+    border-top:1px solid var(--line);
+    font-family:var(--serif);
+    font-size:1.12rem;
+    line-height:1.7;
+    color:var(--green);
+    max-width:66ch;
+  }
+  footer{
+    display:flex;
+    justify-content:space-between;
+    gap:24px;
+    align-items:baseline;
+    padding:38px 0 60px;
+    margin-top:46px;
+    border-top:1px solid var(--line);
+    font-size:.78rem;
+    line-height:1.6;
+    color:var(--muted);
+  }
+  footer p{margin:0;max-width:62ch}
+  footer .mark{
+    font-family:var(--serif);
+    font-style:italic;
+    color:var(--terra);
+    white-space:nowrap;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:820px){
+    .hero-mark{right:-120px;top:20px;width:280px;height:280px;opacity:.32}
+    dl.ficha{grid-template-columns:1fr 1fr}
+    .benefits{grid-template-columns:1fr;gap:22px}
+  }
+  @media (max-width:600px){
+    body{font-size:16px}
+    .page{padding:0 20px}
+    .hero{padding:48px 0 34px}
+    dl.ficha{grid-template-columns:1fr}
+    .section{padding-top:40px;margin-top:34px}
+    .section-head{gap:12px}
+    .consigna p{padding-left:24px}
+    .consigna::before{left:-4px;font-size:4rem}
+    .micro div{grid-template-columns:1fr;gap:4px}
+    footer{display:block}
+    footer .mark{display:block;margin-top:14px}
+  }
+
+  @media print{
+    @page{size:A4;margin:18mm 20mm}
+    body{background:#fff;font-size:10.5pt;line-height:1.6}
+    .page{max-width:none;padding:0}
+    .inner{max-width:none}
+    .hero{padding-top:0;padding-bottom:18pt}
+    .hero-mark{display:none}
+    .section{padding-top:22pt;margin-top:20pt}
+    h2{break-after:avoid}
+    h3{break-after:avoid}
+    .figure,.callout,.caution,.consigna,.benefit,tr{break-inside:avoid}
+    dl.ficha,.keep{break-inside:avoid}
+    caption,thead{break-after:avoid}
+    thead{display:table-header-group}
+    .figure-frame{box-shadow:none}
+    footer{padding-bottom:0}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <svg class="hero-mark" viewBox="0 0 300 300" aria-hidden="true">
+      <circle cx="150" cy="150" r="142"></circle>
+      <circle cx="150" cy="150" r="108"></circle>
+      <circle cx="150" cy="150" r="70"></circle>
+    </svg>
+    <div class="hero-copy">
+      <p class="eyebrow">Sistema Biodanza &middot; Vivencia</p>
+      <h1>Ronda Lenta</h1>
+      <p class="subtitle">La lentitud como forma de encuentro</p>
+      <div class="hero-rule"></div>
+      <p class="lead">Un círculo de personas que se toma de las manos y aprende a moverse a otra velocidad. No hay coreografía que memorizar ni meta que alcanzar: hay un espacio, una música, un grupo y la invitación a habitar el propio cuerpo sin prisa.</p>
+    </div>
+  </header>
+
+  <div class="inner">
+
+    <figure class="figure">
+      <div class="figure-frame">
+        <img src="ronda_lenta.png" alt="Acuarela de un grupo de adultos en ronda dentro de una sala luminosa; una persona de espaldas abre los brazos hacia el grupo y los demás se enlazan de distintas maneras, con las manos o la cintura." width="1152" height="768">
+      </div>
+      <figcaption>Ir despacio, juntos: la ronda se abre para recibir a quien llega.</figcaption>
+    </figure>
+
+    <aside aria-label="Ficha de la vivencia">
+      <dl class="ficha">
+      <div>
+        <dt>Duración</dt>
+        <dd>15–20 min <span>ampliable a 10–25 según el grupo</span></dd>
+      </div>
+      <div>
+        <dt>Participantes</dt>
+        <dd>6–30 personas <span>varias rondas si el grupo es numeroso</span></dd>
+      </div>
+      <div>
+        <dt>Espacio</dt>
+        <dd>Sala diáfana <span>suelo firme, temperatura cálida</span></dd>
+      </div>
+      <div>
+        <dt>Música</dt>
+        <dd>1–3 piezas lentas <span>60–72 pulsaciones por minuto</span></dd>
+      </div>
+      <div>
+        <dt>Momento</dt>
+        <dd>Apertura o cierre <span>también como bisagra reguladora</span></dd>
+      </div>
+      <div>
+        <dt>Línea de vivencia</dt>
+        <dd>Afectividad <span>con apertura a la trascendencia</span></dd>
+      </div>
+      </dl>
+    </aside>
+
+    <section class="section" id="introduccion">
+      <div class="section-head intro-head">
+        <h2>Una vivencia de desaceleración y encuentro</h2>
+      </div>
+      <p>La lentitud, en un mundo que premia la aceleración, se vuelve una forma de atención. La Ronda Lenta propone un tiempo distinto: el cuerpo baja el ritmo, la respiración encuentra su caudal y la mirada deja de correr hacia lo siguiente. Es una de las formas más sencillas de la práctica vivencial de Biodanza y, precisamente por su sencillez, una de las que exige más presencia.</p>
+      <p>No se trata de una danza con pasos que deban reproducirse con exactitud, sino de un dispositivo de encuentro: un círculo, un movimiento compartido y una música que sostiene. Su fuerza no está en hacer mucho, sino en permitir que lo que ya está —el peso del cuerpo, la respiración, la mano del compañero, el sonido del salón— se vuelva perceptible.</p>
+      <p>La Ronda Lenta no busca producir una emoción determinada ni demostrar que el grupo está unido. Crea condiciones para que el encuentro ocurra, si ocurre. Y cuida algo esencial: que cada persona pueda participar desde su propio tempo, su propia historia y sus propios límites.</p>
+      <div class="callout">
+        <p class="callout-title">Una precisión necesaria</p>
+        <p>En los catálogos de Biodanza, «Ronda Lenta» no aparece siempre como el nombre de un ejercicio único. Designa más bien una familia de dispositivos: la <strong>ronda de mecimiento</strong> —balanceo, contacto, ojos cerrados, regresión suave— y la <strong>ronda de activación lenta</strong>, que sirve para salir de la regresión y volver a la acción. Esta descripción se centra en la primera, porque es la que sugiere la consigna aportada, y toma de la segunda el cuidado del desplazamiento. No se presenta, por tanto, como una danza oficial con coreografía fija.</p>
+      </div>
+    </section>
+
+    <section class="section" id="objetivo">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2>Objetivo o Propósito</h2>
+      </div>
+      <div class="source">
+        <span class="label">Punto de partida</span>
+        El objetivo de esta danza es explorar el movimiento de manera lenta y consciente, permitiendo a los danzantes conectarse con su cuerpo y su respiración. Se busca crear un ambiente sereno donde cada participante pueda disfrutar del momento presente.
+      </div>
+      <p>La formulación anterior puede precisarse así: el propósito central de la Ronda Lenta es <strong>crear un espacio-tiempo protegido en el que el cuerpo pueda desacelerar y el grupo pueda reconocerse</strong>. No se persigue la inmovilidad ni un estado de relajación medible, sino una cualidad de presencia: estar en el movimiento, en la respiración y en el vínculo sin la urgencia de llegar a ninguna parte.</p>
+      <p>Desde el marco biodanzístico, puede leerse como una vivencia que actúa sobre la <em>matriz grupal</em>: ese tejido afectivo que se forma cuando las personas comparten un ritmo, un espacio y una intención. La ronda hace visible a cada participante —nadie queda delante ni detrás— y ofrece un continente para la experiencia. La lentitud, a su vez, favorece la percepción de sí y la aparición de una afectividad tranquila, sin exhibición.</p>
+
+      <h3>Propósitos específicos</h3>
+      <ul class="clean">
+        <li><strong>Desacelerar el cuerpo y la atención</strong> para salir del registro de la tarea y entrar en el de la sensación.</li>
+        <li><strong>Favorecer la percepción interoceptiva y propioceptiva:</strong> sentir el peso, los apoyos, el tono muscular y la respiración espontánea.</li>
+        <li><strong>Construir o afirmar la matriz grupal</strong> mediante un ritmo compartido, el contacto de las manos y el reconocimiento de las miradas.</li>
+        <li><strong>Integrar la experiencia</strong> cuando la ronda se sitúa al final de la sesión, permitiendo que lo vivido se asiente.</li>
+        <li><strong>Abrir la dimensión afectiva</strong> y, en algunos grupos, una resonancia trascendente: la sensación de formar parte de algo mayor que uno mismo.</li>
+      </ul>
+
+      <h3>Lo que la vivencia no se propone</h3>
+      <p>No es una demostración de destreza, no es una técnica de meditación ni una terapia, y no exige sentir alegría, paz o amor. Tampoco busca inducir trance ni un estado extraordinario de conciencia. Su ambición es más discreta y más difícil: <strong>ofrecer condiciones para que cada persona habite el presente con su cuerpo y con otros</strong>. Si la calma aparece, se recibe; si no aparece, también hay vivencia.</p>
+    </section>
+
+    <section class="section" id="elementos">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2>Elementos Claves</h2>
+      </div>
+      <p>La Ronda Lenta se sostiene en pocos elementos. Su riqueza no proviene de agregar estímulos, sino de cuidar la calidad de cada uno.</p>
+
+      <h3>1. La lentitud como cualidad, no como velocidad</h3>
+      <p>Lento no significa mecánico, blando ni inmóvil. Significa que el movimiento conserva tono, continuidad y dirección, pero se despliega en un tiempo que permite sentirlo. Un balanceo apenas perceptible puede ser más lento que un paso amplio; lo importante no es la amplitud ni la medida del metrónomo, sino la <strong>presencia muscular y sensorial</strong> con la que se realiza.</p>
+
+      <h3>2. El círculo como matriz de encuentro</h3>
+      <p>La disposición circular iguala el espacio: todas las personas se ven y son vistas, nadie ocupa un lugar secundario. Esa geometría sencilla contiene al grupo y permite que la atención oscile entre el propio cuerpo y el conjunto. El círculo no encierra: <strong>delimita un adentro compartido</strong> y permite que cada persona se retire sin deshacer el clima, soltando las manos con cuidado.</p>
+
+      <h3>3. Las manos: contacto sin apoyo</h3>
+      <p>Tomarse de las manos es una de las señales más claras de la ronda, pero no es obligatorio. Quien prefiera participar sin contacto conserva su lugar y puede apoyar las manos sobre el pecho o dejarlas sueltas. Cuando hay contacto, las manos se ofrecen y se reciben con suavidad: <strong>no se tira, no se cuelga el peso, no se aprieta</strong>. La mano es un puente, no una baranda. El facilitador debe nombrar esta diferencia y cuidar que nadie sea tomado por sorpresa. En la ronda de mecimiento los ojos suelen cerrarse durante el balanceo; si el grupo se desplaza, conviene mantenerlos abiertos o entornados. En algunos estilos se permite un contacto leve de hombros, cintura o cabeza, siempre con consentimiento.</p>
+
+      <h3>4. La respiración espontánea</h3>
+      <p>No se enseña una técnica respiratoria ni se cuenta el aire. La respiración es un indicador y un acompañante: si se acelera, se puede notar; si se contiene, se puede soltar. El movimiento lento suele invitarla a hacerse más amplia y abdominal, pero <strong>no se fuerza ningún patrón</strong>. Un suspiro, un bostezo o una pausa son bienvenidos: el cuerpo también participa así.</p>
+
+      <h3>5. La música que sostiene</h3>
+      <p>La música no impone una coreografía, pero sostiene el pulso y el clima. Su pulso debe ser estable y su fraseo continuo, con un volumen medio-bajo que permita escuchar la respiración y el roce de los pies. <strong>La música sostiene el tiempo y el clima, pero no debe absorber toda la atención</strong>. Cuando la pieza tiene cambios bruscos, golpes o silencios inesperados, la ronda pierde continuidad.</p>
+
+      <h3>6. La mirada: un umbral, no una exigencia</h3>
+      <p>En la ronda de mecimiento la mirada no es el centro; pertenece a las rondas de miradas. Aquí se ofrece hacia el final, como una apertura posible, no como una tarea. Mirar y dejarse mirar es un modo de decir «estoy aquí contigo», pero la mirada de la Ronda Lenta es breve, suave y sin exigencia de reciprocidad; no se fija, no se escudriña, no se interpreta. Algunas personas sostendrán el contacto visual unos segundos; otras mirarán el suelo o el horizonte. Todas las formas son legítimas. <strong>Reconocer no es invadir</strong>, y ese límite debe quedar claro desde la consigna.</p>
+
+      <h3>7. La sincronía sin uniformidad</h3>
+      <p>El grupo encuentra una cadencia común, pero no se vuelve una masa homogénea. Cada cuerpo tiene su tempo, su amplitud y su manera de pisar. La sincronía aparece cuando las diferencias se acomodan en un mismo pulso, no cuando se borran. Esa es una de las enseñanzas silenciosas de la vivencia: <strong>se puede ir juntos sin ir iguales</strong>.</p>
+
+      <h3>8. El silencio y la escucha del entorno</h3>
+      <p>Además de la música, hay un fondo sonoro que sostiene la experiencia: la respiración de los demás, los pasos, el crujido del suelo, el aire. Escucharlo amplía la percepción y da la sensación de que el grupo ocupa un lugar real. El facilitador cuida que el silencio no se vuelva tenso ni que las palabras llenen cada pausa.</p>
+
+      <h3>Qué distingue a la Ronda Lenta</h3>
+      <p>La Ronda Lenta comparte el círculo y el contacto con otras rondas de Biodanza, pero su eje no es el mismo. Distinguirla evita convertirla en un cajón de sastre y ayuda a elegirla con intención.</p>
+      <div class="table-wrap keep">
+        <table>
+          <caption>La ronda lenta frente a otras rondas</caption>
+          <thead>
+            <tr><th scope="col">Ronda</th><th scope="col">Eje</th><th scope="col">Diferencia con la Ronda Lenta</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Ronda de Presencia</th><td>Atención al aquí y ahora; presencia compartida.</td><td>Su eje es la atención, no el tempo; puede realizarse a distintas velocidades.</td></tr>
+            <tr><th scope="row">Ronda de Miradas</th><td>El contacto visual como centro de la vivencia.</td><td>La ronda lenta no exige mirar; la mirada, si aparece, es un umbral.</td></tr>
+            <tr><th scope="row">Ronda de Confianza</th><td>Una persona cierra los ojos y se deja guiar por el grupo.</td><td>La Ronda Lenta no delega la orientación; si alguien cierra los ojos, lo hace durante el balanceo y conserva su autonomía.</td></tr>
+            <tr><th scope="row">Ronda Activa</th><td>Pulso rápido, vitalidad, desplazamiento amplio.</td><td>La ronda lenta reduce el tempo y la amplitud, no la presencia.</td></tr>
+            <tr><th scope="row">Ronda Lenta</th><td>Tempo reducido, balanceo y contención.</td><td>Su eje es la desaceleración y la matriz grupal; no es una coreografía.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>La diferencia no es de valor: cada ronda cumple una función distinta en la curva de una sesión. La Ronda Lenta es la que invita a bajar la velocidad sin perder el encuentro; por eso suele elegirse cuando el grupo necesita llegar, regularse o integrar, más que cuando necesita descargar energía. No debe confundirse la <strong>Ronda Activa</strong>, de pulso rápido, con la <strong>ronda de activación lenta</strong>, que es una ronda lenta de salida.</p>
+    </section>
+
+    <section class="section" id="dinamica">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2>Dinámica</h2>
+      </div>
+      <p>La siguiente secuencia es una propuesta, no un protocolo rígido. El facilitador puede acortar, ampliar o reorganizar los pasos según el grupo, el espacio y la música. Los tiempos son orientativos y suponen una vivencia de 15 a 20 minutos.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Recorrido sugerido</caption>
+          <thead>
+            <tr><th scope="col">Momento</th><th scope="col">Tiempo</th><th scope="col">Qué se propone</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><strong>Preparación</strong></th><td class="dur">antes</td><td>Despejar el espacio, regular la luz, probar la música y disponer las salidas. Proponer descalzarse o usar calzado cómodo, según el suelo y el grupo. Explicar brevemente la vivencia y pedir consentimiento para el contacto.</td></tr>
+            <tr><th scope="row"><strong>1. Formar el círculo</strong></th><td class="dur">2 min</td><td>Ubicarse en ronda, con distancia cómoda y rodillas libres. Ofrecer las manos; quien no desee contacto, conserva su lugar.</td></tr>
+            <tr><th scope="row"><strong>2. Llegar al cuerpo</strong></th><td class="dur">2–3 min</td><td>Sentir los apoyos, el peso, el tono y la respiración. Escuchar el sonido del salón. Sin mover los pies todavía.</td></tr>
+            <tr><th scope="row"><strong>3. Balanceo inicial</strong></th><td class="dur">2–3 min</td><td>Un balanceo pequeño y lateral, sin desplazamiento. Encontrar el propio tempo y dejar que la música lo acompañe.</td></tr>
+            <tr><th scope="row"><strong>4. Caminar lento</strong></th><td class="dur">3–4 min</td><td>Desplazarse en un mismo sentido, con pasos cortos y continuos, sin arrastrar los pies. Mantener la ronda y la distancia.</td></tr>
+            <tr><th scope="row"><strong>5. Detenerse y mecerse</strong></th><td class="dur">2 min</td><td>Aquietar el desplazamiento y volver al balanceo. Sentir el círculo como un cuerpo que respira. Miradas breves y opcionales.</td></tr>
+            <tr><th scope="row"><strong>6. Abrir la mirada</strong></th><td class="dur">1–2 min</td><td>Reconocer a quienes están cerca y al otro lado de la ronda. Sonrisa suave, sin obligación. Nombrar el encuentro con el gesto.</td></tr>
+            <tr><th scope="row"><strong>7. Aquietarse</strong></th><td class="dur">1–2 min</td><td>Llegar a una quietud gradual, conservando el contacto. Un instante de silencio antes de cerrar.</td></tr>
+            <tr><th scope="row"><strong>8. Cerrar la ronda</strong></th><td class="dur">2 min</td><td>Soltar las manos despacio, agradecer con una palabra o un gesto y volver a la sala. Sin aplausos ni evaluación.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>La curva interna</h3>
+      <p>Dentro de esos minutos se dibuja la curva interna de la vivencia: <strong>entrada, ascenso suave, plenitud serena, descenso e integración</strong>. La entrada es la llegada al círculo y al cuerpo; el ascenso, el momento en que el movimiento se organiza; la plenitud, cuando el grupo encuentra su cadencia; el descenso, cuando el movimiento se aquieta; y la integración, cuando el silencio permite que lo vivido se asiente. La Ronda Lenta no necesita un clímax intenso: su punto más alto es una <em>plenitud tranquila</em>, no una explosión.</p>
+
+      <div class="callout">
+        <p class="callout-title">Notas de facilitación</p>
+        <p>La voz del facilitador es parte del ambiente: pocas palabras, tono bajo, frases cortas y pausas. Conviene modelar el movimiento desde la ronda o desde el borde, sin convertirse en el centro. En grupos numerosos, una segunda persona puede cuidar el espacio y las salidas. Durante la vivencia no se corrige la forma de bailar; se acompaña lo que sucede. Si alguien se emociona, se le ofrece presencia y tiempo, sin interpretar ni forzar una elaboración verbal.</p>
+      </div>
+
+      <div class="caution">
+        <p class="callout-title">Cuidados y adaptaciones</p>
+        <ul>
+          <li>Evitar caminar con los ojos cerrados: se pierde la referencia espacial y el grupo puede desorientarse. Si alguien desea cerrarlos, que sea durante el balanceo o la quietud, nunca mientras se desplaza.</li>
+          <li>No inducir giros rápidos ni cambios bruscos de dirección. La consigna del «giro» es una imagen; si se gira, que sea lento, en un solo sentido y con los ojos abiertos.</li>
+          <li>Cuidar rodillas, cadera y espalda: pasos cortos, rodillas sin bloqueo y sin tirones de brazos.</li>
+          <li>Ofrecer alternativas a quien tenga vértigo, problemas de equilibrio, embarazo, cirugía reciente o dolor: balanceo sentado, participación sin desplazamiento o desde el borde.</li>
+          <li>Respetar el consentimiento y los límites de contacto. Nadie debe sentirse obligado a tomarse de las manos ni a sostener la mirada.</li>
+          <li>Mantener una temperatura agradable, agua disponible y un suelo libre de obstáculos. Revisar que las salidas estén despejadas.</li>
+          <li>No prometer efectos terapéuticos. Si aparece una regresión emocional, un semitrance o un malestar intenso, contener con presencia y respeto, no interpretar, permitir un retorno gradual y derivar a un profesional si es intenso o persistente.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="beneficios">
+      <div class="section-head">
+        <span class="num">04</span>
+        <h2>Beneficios para los Participantes</h2>
+      </div>
+      <p>Los beneficios que siguen son <strong>posibilidades de la experiencia</strong>, no resultados garantizados ni efectos terapéuticos específicos. Dependen de la persona, del grupo, del contexto y de la calidad de la facilitación. Su valor está en ofrecer un mapa de lo que puede favorecerse, no en prometer un resultado.</p>
+
+      <div class="benefits">
+        <div class="benefit">
+          <h3><span class="dim">Dimensión corporal</span>Un cuerpo más disponible</h3>
+          <p>El movimiento lento y continuo permite explorar el equilibrio, la coordinación y la propiocepción sin exigencia. Algunas personas describen una sensación de soltura, de menor tensión en hombros y mandíbula, y una respiración más amplia. No es ejercicio cardiovascular ni entrenamiento de flexibilidad; es una invitación a habitar el cuerpo con comodidad.</p>
+        </div>
+        <div class="benefit">
+          <h3><span class="dim">Dimensión psicológica</span>Bajar la urgencia</h3>
+          <p>La lentitud ofrece un contraste con la velocidad cotidiana y puede favorecer una sensación de calma, de pausa y de perspectiva. Al no haber nada que producir, se abre un espacio para observar lo que se siente sin juzgarlo. Para algunas personas, esto puede ser un ensayo de una relación más amable con su estado interior.</p>
+        </div>
+        <div class="benefit">
+          <h3><span class="dim">Dimensión vincular</span>Reconocer y sentirse reconocido</h3>
+          <p>El círculo, el contacto y la mirada construyen una experiencia de pertenencia. La ronda permite comprobar que estar con otros no exige hablar, rendir ni agradar; basta con compartir un tiempo y un ritmo. Ese aprendizaje puede fortalecer la confianza, la empatía y la percepción del grupo como una red de apoyo.</p>
+        </div>
+        <div class="benefit">
+          <h3><span class="dim">Dimensión existencial</span>La celebración serena</h3>
+          <p>La vivencia invita a valorar el instante y la propia presencia como algo significativo. La celebración que propone no es eufórica: es un agradecimiento tranquilo por estar aquí, con otros, en un cuerpo vivo. No promete revelar una esencia inmutable; ofrece, si acaso, un contacto más directo con aquello que cada persona reconoce como propio. Para algunas personas puede resonar con un sentido de trascendencia o de conexión con la vida; para otras, será simplemente un momento agradable. Ambas cosas son válidas.</p>
+        </div>
+      </div>
+
+      <p style="margin-top:24px">Hay un beneficio que no aparece en las listas y que puede ser recordado: <strong>la experiencia de no tener que producir nada para ser parte del grupo</strong>. En una cultura que mide el valor por el rendimiento, la Ronda Lenta ofrece un tiempo donde el valor está en estar. Esa vivencia, breve y sencilla, puede dejar una huella más duradera que cualquier explicación.</p>
+
+      <div class="caution">
+        <p class="callout-title">Para no confundir beneficios con promesas</p>
+        <p>La Ronda Lenta no sustituye un tratamiento psicológico o médico, no diagnostica y no garantiza estados de bienestar. Tampoco es una técnica para «descargar» emociones ni para resolver conflictos grupales. Su aporte es vivencial: ofrece un contexto seguro para sentir, encontrarse y descansar del ritmo habitual. Lo que cada persona haga con esa experiencia pertenece a su propio proceso.</p>
+      </div>
+    </section>
+
+    <section class="section" id="consigna">
+      <div class="section-head">
+        <span class="num">05</span>
+        <h2>Consigna Propuesta</h2>
+      </div>
+      <blockquote class="consigna">
+        <p>Deja que cada movimiento lento te ancle en el presente. Conéctate con tus compañeros y celebremos juntos la magia de la ronda lenta, donde cada paso es un acto de serenidad y cada giro, una invitación a la conexión.<span class="who">Consigna de la vivencia</span></p>
+      </blockquote>
+      <p>La consigna se conserva íntegra. Su fuerza está en la sencillez y en el tono de invitación: no ordena un estado, propone una dirección. Conviene decirla <strong>antes de que comience la música</strong>, con voz baja y sin apuro, dejando que las imágenes del «ancla», el «paso» y el «giro» resuenen sin explicarlas demasiado. Una consigna explicada en exceso pierde su capacidad de abrir la experiencia.</p>
+
+      <h3>Cómo decirla</h3>
+      <ul class="clean">
+        <li>Esperar silencio y miradas atentas; no competir con la música.</li>
+        <li>Hablar en 25–35 segundos, con pausas breves después de cada frase.</li>
+        <li>No añadir interpretaciones ni promesas; no decir «esto te va a sanar» ni «debes sentir paz».</li>
+        <li>No repetirla durante la vivencia: la consigna se dice una vez y el silencio hace el resto.</li>
+      </ul>
+
+      <h3>Sobre la palabra «giro»</h3>
+      <p>La consigna menciona un giro, pero no obliga a girar físicamente. El giro no es un elemento documentado de la ronda de mecimiento; en la consigna funciona como imagen del movimiento de la vida o como giro interno de la atención. Si el grupo decide girar, debe hacerlo lento, en un solo sentido, con los ojos abiertos y sin perder la distancia; si alguien prefiere no girar, continúa caminando o balanceándose. <strong>La imagen poética no es una instrucción técnica.</strong></p>
+
+    </section>
+
+    <section class="section" id="curva">
+      <div class="section-head">
+        <span class="num">06</span>
+        <h2>Lugar Sugerido para la Curva Vivencial</h2>
+      </div>
+      <p>La <strong>curva de la sesión</strong> es el recorrido de intensidad que va de la apertura al cierre; la <strong>curva interna</strong> es el arco propio de cada vivencia. La Ronda Lenta tiene dos lugares naturales en la curva de la sesión, y un tercero que depende de la pericia del facilitador. La ubicación no es un dogma: la sensibilidad del grupo, la hora, la temperatura y el tema de la sesión pesan tanto como cualquier modelo. La numeración de las fases varía según la escuela; aquí se usa solo como orientación.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Ubicaciones posibles</caption>
+          <thead>
+            <tr><th scope="col">Momento</th><th scope="col">Sentido</th><th scope="col">Cuidados</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span class="tag">Principal</span><br><strong>Apertura</strong><br><span class="dur">Fase I</span></th>
+              <td>Funciona como ronda de llegada: permite pasar de la actividad cotidiana al registro corporal y construye la matriz grupal antes de las danzas de mayor activación.</td>
+              <td>No alargarla hasta enfriar al grupo. Dejar una transición clara hacia la siguiente propuesta.</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="tag">Alternativa</span><br><strong>Descenso y cierre</strong><br><span class="dur">Fases IV–V</span></th>
+              <td>Después de una activación, ayuda a bajar el tono, integrar lo vivido y despedir la sesión con afectividad y serenidad.</td>
+              <td>Evitar que el descenso sea tan largo que disuelva la energía del grupo. Cuidar el silencio final.</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="tag terra">Bisagra</span><br><strong>Sesiones largas</strong></th>
+              <td>Puede funcionar como transición entre dos bloques, para regular el grupo sin cortar el hilo de la sesión.</td>
+              <td>Requiere experiencia: una ronda lenta en medio de una curva ascendente puede enfriar el proceso si no se la trabaja con intención.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Conviene distinguir dos acentos dentro de las rondas lentas. La <strong>ronda de mecimiento</strong> pertenece al descenso, al centro de la curva o a la apertura como umbral; la <strong>ronda de activación lenta</strong> sirve para salir de la regresión y suele ubicarse después del mecimiento o del nido. Esta propuesta se centra en la primera, pero toma de la segunda el cuidado del desplazamiento.</p>
+
+      <h3>Por qué no suele ir en el clímax</h3>
+      <p>El punto de mayor intensidad de una sesión —la fase de plenitud o clímax— pide movimiento, expresión y expansión. Interrumpir ese ascenso con una ronda lenta puede producir una caída brusca del tono y dejar al grupo desconcertado. La lentitud no es un recurso para «bajar» a cualquier precio, sino una cualidad que se elige cuando el momento la pide.</p>
+      <p>La excepción son las sesiones cuyo tema central es la afectividad, la integración o la trascendencia: allí la Ronda Lenta puede ocupar el centro de la curva, siempre que se la prepare con una entrada gradual y se la continúe con una integración igualmente cuidada. En ese caso, el clímax no es eufórico sino sereno, y la vivencia se convierte en el corazón de la sesión.</p>
+
+      <div class="callout">
+        <p class="callout-title">Criterios para decidir</p>
+        <p>Antes de ubicarla, conviene preguntarse: ¿el grupo necesita llegar o necesita integrar? ¿Viene de una actividad intensa o de una jornada de dispersión? ¿Hay tiempo suficiente para un descenso y un cierre? ¿El espacio permite caminar en círculo sin obstáculos? ¿La música elegida sostiene el tiempo previsto? La respuesta a estas preguntas vale más que cualquier esquema.</p>
+      </div>
+    </section>
+
+    <section class="section" id="musicas">
+      <div class="section-head">
+        <span class="num">07</span>
+        <h2>Músicas Sugeridas</h2>
+      </div>
+      <p>Una buena música para la Ronda Lenta tiene pulso estable, fraseo continuo y un carácter cálido que no compita con la atención. El rango de <strong>60 a 72 pulsaciones por minuto</strong> es una referencia práctica, no una norma del sistema. En la práctica de Biodanza se suele preferir una música «muy dulce», con entrada progresiva del ritmo, y piezas de tres a seis minutos; una de cinco o seis puede sostener toda la vivencia si tiene arco interno. Se prefieren timbres acústicos o vocales suaves, armonías consonantes y escasos cambios de intensidad.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Referencias de escucha · tres fases</caption>
+          <thead>
+            <tr><th scope="col">Fase</th><th scope="col">Pieza / intérprete</th><th scope="col">Duración</th><th scope="col">Por qué puede funcionar</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="rowgroup" rowspan="3"><strong>Apertura</strong><br><span class="dur">llegada</span></th>
+              <td>Planet Cosmic</td><td class="dur">5:49</td>
+              <td>Textura amplia y sin urgencia; deja espacio para reconocer el cuerpo y el salón.</td>
+            </tr>
+            <tr>
+              <td>Clannad</td><td class="dur">4:36</td>
+              <td>Melodía cálida y flujo continuo; acompaña el primer balanceo sin dirigirlo.</td>
+            </tr>
+            <tr>
+              <td>Sanctuary</td><td class="dur">5:26</td>
+              <td>Clima recogido y estable; útil cuando el grupo llega disperso o agitado.</td>
+            </tr>
+            <tr>
+              <th scope="rowgroup" rowspan="4"><strong>Desarrollo</strong><br><span class="dur">encuentro</span></th>
+              <td>Gostoso de Mais — Maria Bethânia</td><td class="dur">3:37</td>
+              <td>Voz cercana y balanceo natural; aporta calidez sin perder intimidad.</td>
+            </tr>
+            <tr>
+              <td>Coisa Mais Linda — Caetano Veloso</td><td class="dur">3:19</td>
+              <td>Delicadeza melódica y pulso accesible; sostiene el caminar lento.</td>
+            </tr>
+            <tr>
+              <td>Onde Andará o Meu Amor — Maria Bethânia</td><td class="dur">3:33</td>
+              <td>Cierta nostalgia serena; puede profundizar el clima afectivo del grupo.</td>
+            </tr>
+            <tr>
+              <td>What a Wonderful World — Jane Duboc</td><td class="dur">3:00</td>
+              <td>Reconocimiento y gratitud; funciona si el grupo ya está instalado en la ronda.</td>
+            </tr>
+            <tr>
+              <th scope="rowgroup" rowspan="4"><strong>Cierre</strong><br><span class="dur">integración</span></th>
+              <td>Thanksgiving — George Winston</td><td class="dur">3:56</td>
+              <td>Piano que se aquieta de forma natural; ideal para el descenso.</td>
+            </tr>
+            <tr>
+              <td>Love Theme (Midnight Express) — Giorgio Moroder</td><td class="dur">5:34</td>
+              <td>Arco amplio y emotivo; permite que el silencio final tenga espesor.</td>
+            </tr>
+            <tr>
+              <td>Let It Be — The Beatles</td><td class="dur">4:06</td>
+              <td>Mensaje de aceptación y despedida; muy conocido, conviene valorar si invita a cantar.</td>
+            </tr>
+            <tr>
+              <td>Imagine — Joan Baez</td><td class="dur">3:25</td>
+              <td>Voz y piano serenos; cierre de gratitud y apertura, sin solemnidad excesiva.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Estas piezas forman parte de la colección local <em>ARECO 14 · Rondas Lentas</em>, una fuente práctica para elegir un tramo. No constituyen un repertorio oficial de Biodanza ni una lista cerrada: son referencias para escuchar, comparar y elegir. La tabla ofrece alternativas, no una secuencia: un recorrido de 15 a 20 minutos usa dos o tres piezas, o una sola. No se trata de encadenar las once. También puede explorarse <em>Ronda – Sampa</em>, de Emilio Santiago, por su clima afectivo y su pulso sereno.</p>
+
+      <h3>Si se usa una sola pieza</h3>
+      <p>No hacen falta tres canciones. Una pieza de cinco o seis minutos con introducción, desarrollo y coda puede sostener toda la vivencia. En ese caso, conviene elegir una música con <strong>arco interno</strong>: que empiece sin prisa, gane cuerpo a mitad de camino y termine de forma natural. La continuidad evita cortes que devuelvan al grupo a la lógica de la tarea.</p>
+
+      <div class="callout">
+        <p class="callout-title">Criterios prácticos de escucha</p>
+        <ul>
+          <li>Probar el volumen en la sala y con el grupo ya ubicado: debe permitir escuchar la respiración y la voz del facilitador sin esfuerzo.</li>
+          <li>Evitar piezas con final abrupto, publicidad, silencios largos o cambios de tempo que obliguen a reaccionar.</li>
+          <li>Desconfiar del «new age» genérico y de los sonidos de la naturaleza como recurso automático: no toda música lenta sostiene un encuentro.</li>
+          <li>Escuchar la letra antes de usarla. Una canción con un contenido muy literal puede orientar la experiencia más de lo conveniente.</li>
+          <li>Usar fuentes legales y audio de buena calidad; una grabación distorsionada rompe la intimidad que la vivencia necesita.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="imagen">
+      <div class="section-head">
+        <span class="num">08</span>
+        <h2>Imagen Sugerida</h2>
+      </div>
+      <p>Una acuarela horizontal en proporción <strong>3:2</strong>, de línea fina y aguadas transparentes, que muestra a un grupo de adultos en ronda dentro de una sala luminosa. En el primer plano, una persona de espaldas abre los brazos hacia el grupo; los demás están de pie, descalzos, enlazados de distintas maneras: varios se toman de las manos, otros se acompañan con una mano en la cintura, y otros permanecen sin contacto. Las expresiones son serenas; hay una leve inclinación de escucha. El movimiento es apenas perceptible: un balanceo leve, un paso contenido.</p>
+      <p>La composición no busca una geometría perfecta: la ronda se muestra como un espacio que se abre para recibir, y la figura del primer plano funciona como umbral entre quien mira y quienes danzan. Al fondo, ventanales amplios dejan entrar una luz dorada y difusa; el suelo de madera y las paredes lavadas en verde y lavanda sostienen el clima. La paleta combina salvia, terracota, durazno, lavanda y turquesa sobre papel blanco, con sombras muy suaves.</p>
+
+      <h3>Composición</h3>
+      <ul class="clean">
+        <li>Plano a la altura de los ojos, ligeramente elevado, con el grupo ocupando el centro y aire de papel alrededor.</li>
+        <li>Figuras completas, sin primeros planos que dramaticen la escena; la persona del primer plano está de espaldas y no muestra el rostro.</li>
+        <li>Manos y brazos verosímiles: el contacto se ve cuidado, no fusionado. La imagen muestra distintas formas de contacto, no una cadena uniforme; esa variedad es intencional.</li>
+        <li>La figura del primer plano es el umbral; el borde inferior queda abierto para quien mira.</li>
+      </ul>
+
+      <h3>Lo que conviene evitar</h3>
+      <ul class="clean">
+        <li>La estética de spa, de retiro o de meditación individual: aquí el centro es el encuentro circular.</li>
+        <li>Sonrisas forzadas, éxtasis, brazos en alto o gestos de espectáculo.</li>
+        <li>Ropas idénticas, simbología religiosa, logotipos o textos dentro de la imagen.</li>
+        <li>Perspectivas que conviertan a las personas en una masa indistinta: cada cuerpo debe conservar su lugar.</li>
+      </ul>
+
+      <p>La imagen es una ilustración de apoyo, no un registro documental de una sesión. Su función es evocar el clima de la vivencia y acompañar la lectura, no prescribir una forma única de bailarla.</p>
+
+      <div class="callout">
+        <p class="callout-title">Leyenda de la imagen</p>
+        <p style="font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--green);margin-bottom:0">«Ir despacio, juntos: la ronda se abre para recibir a quien llega.»</p>
+      </div>
+    </section>
+
+    <p class="closing">La Ronda Lenta no es una pausa entre dos actividades: es una manera de estar. Cuando el círculo se aquieta y las manos se sueltan despacio, queda algo que no se dijo con palabras: la experiencia de haber compartido un tiempo en el que nadie tenía que apurarse. Ese es su regalo más discreto y, quizá, el más duradero.</p>
+
+    <footer>
+      <p>Material de apoyo para facilitadores y participantes de Biodanza. Las orientaciones son una propuesta abierta y no sustituyen la formación específica ni el acompañamiento profesional cuando sea necesario.</p>
+      <span class="mark">Ronda Lenta · Biodanza</span>
+    </footer>
+
+  </div>
+</main>
+</body>
+</html>
